@@ -1,0 +1,15 @@
+frames: 10
+voxel: 0.0200 m, maxIter: 100, inlierRatio: 1.00
+mean |ex|: 0.001958 m, mean |ey|: 0.039289 m
+rmse ex: 0.003949 m, rmse ey: 0.084649 m
+mean |yaw_err|: 0.077123 deg, median |yaw_err|: 0.001584 deg, max |yaw_err|: 0.746087 deg
+mean fro_rel: 1.346044e-03
+pair median before: 0.146414 m -> after(ours): 0.041879 m, after(matlab): 0.041042 m
+converged pairs: 9/9
+traj completeness: 1.00
+traj length est: 8.748 m, ref: 8.745 m, abs diff: 0.002 m
+endpoint error: 0.003 m
+map o2r mean/median/p90: 0.009/0.002/0.020 m
+map r2o mean/median/p90: 0.009/0.002/0.020 m
+map completeness o2r/r2o: 0.97/0.97 within 0.060 m
+mean rel_ex: 0.0158, mean rel_ey: 0.0062
